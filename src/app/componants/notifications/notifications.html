@@ -1,0 +1,15 @@
+<section class="card" id="notifications">
+    <div class="icon">#</div>
+    <div>
+        <h2>Zone de notifications</h2>
+        <p>Vous avez {{notiflist.length}} nouvelles notifications.</p>
+        <button type="button" (click)="show()">
+            {{isShowing() ? 'Masquer' : 'Afficher les notifs'}}
+        </button>
+        @if(isShowing()){
+            @for(item of notiflist; track item.id){
+                <p class="notifications">{{item.description}}</p>
+            }
+        }
+    </div>
+</section>
