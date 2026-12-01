@@ -9,9 +9,9 @@ import { email } from '@angular/forms/signals';
   styleUrl: './friendslist.css',
 })
 export class Friendslist {
-  friendlist=[
-    {name:'Malek', email: 'malek@esprit.tn'},
-    {name: 'Ouns', email: 'ounes@esprit.tn'},
-    {name: 'Kousai', email: 'kousai@esprit.tn'}
-  ]
+  friendlist = [
+    { name: 'Malek', email: 'malek@esprit.tn' },
+    { name: 'Ouns', email: 'ounes@esprit.tn' },
+    { name: 'Kousai', email: 'kousai@esprit.tn' },
+  ];
 }

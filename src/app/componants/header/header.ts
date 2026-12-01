@@ -8,6 +8,6 @@ import { single } from 'rxjs';
   styleUrl: './header.css',
 })
 export class Header {
-  title=signal('Conferencia');
-  msg="Bienvenue dans notre application";
+  title = signal('Conferencia');
+  msg = 'Bienvenue dans notre application';
 }

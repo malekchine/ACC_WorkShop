@@ -7,15 +7,13 @@ import { Component, signal } from '@angular/core';
   styleUrl: './notifications.css',
 })
 export class Notifications {
-  notiflist=[
-    {id:1,description:'Une nouvelle conférence est disponible.'},
-    {id:2,description:'Sami vous a envoyé une invitation.'}
+  notiflist = [
+    { id: 1, description: 'Une nouvelle conférence est disponible.' },
+    { id: 2, description: 'Sami vous a envoyé une invitation.' },
   ];
-  isShowing=signal(false);
+  isShowing = signal(false);
 
-  show(){
-    this.isShowing.update(v => !v);
+  show() {
+    this.isShowing.update((v) => !v);
   }
-
-  
 }

@@ -7,8 +7,8 @@ import { Component } from '@angular/core';
   styleUrl: './profile.css',
 })
 export class Profile {
-  user={
+  user = {
     name: 'Ahmed',
-    email: 'ahmed@esprit.tn'
-  }
+    email: 'ahmed@esprit.tn',
+  };
 }
